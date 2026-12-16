@@ -123,6 +123,10 @@ build/app/outputs/flutter-apk/app-release.apk
 ## Screenshots
 
 Application screenshots are available in the `screenshots/` directory.
+<img width="478" height="1038" alt="image" src="https://github.com/user-attachments/assets/cb0d6854-8cb2-49a1-aa4f-ebaf9f46ce3d" />
+
+<img width="477" height="1036" alt="image" src="https://github.com/user-attachments/assets/b20f7548-2b65-4fb7-aae8-c4f25242ed3e" />
+
 
 ## Author
 
