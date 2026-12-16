@@ -5,7 +5,6 @@
 // gestures. You can also use WidgetTester to find child widgets in the widget
 // tree, read text, and verify that the values of widget properties are correct.
 
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:loan_emi_calculator/core/features/loan_calculator/data/repositories/loan_repository_impl.dart';
 import 'package:loan_emi_calculator/core/features/loan_calculator/domain/usecases/calculate_emi.dart';
@@ -13,8 +12,7 @@ import 'package:loan_emi_calculator/main.dart';
 
 
 
-import 'package:flutter_test/flutter_test.dart';
-import 'package:loan_emi_calculator/main.dart';
+
 
 void main() {
   testWidgets('Loan EMI Calculator app loads successfully',
